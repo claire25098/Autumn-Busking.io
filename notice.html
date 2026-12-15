@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공지사항 | 청소년 가을 버스킹</title>
+<meta name="description" content="순천 청소년이 함께 만드는 가을 축제, 청소년 가을 버스킹 - 공연 일정, 부스 안내, 참가 신청, 오시는 길">
+<link rel="icon" type="image/png" href="images/maple.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="notice">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="청소년 가을 버스킹 홈"><img class="logo-img" src="images/maple.png" alt="" width="30" height="30">청소년 가을 버스킹</a>
+    <button class="menu-btn" aria-label="메뉴 열기"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="gnb" id="gnb">
+      <a href="booths.html" data-nav="booths">부스 안내</a>
+      <a href="stage.html" data-nav="stage">공연 일정</a>
+      <a href="apply.html" data-nav="apply">참가 신청</a>
+      <a href="location.html" data-nav="location">오시는 길</a>
+      <a href="notice.html" data-nav="notice">공지사항</a>
+      <a href="portfolio.html" data-nav="portfolio">프로젝트 소개</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="sub-hero brown">
+  <div class="wrap">
+    <nav class="crumb"><a href="index.html">홈</a><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg><span>공지사항</span></nav>
+    <p class="eyebrow">NOTICE</p>
+    <h1>공지사항 & 자주 묻는 질문</h1>
+    <p>모집 일정, 운영 안내, 행사 소식을 가장 먼저 알려 드려요.</p>
+  </div>
+</section>
+<div class="wrap section">
+  <div class="toolbar">
+    <div class="tabs" id="noticeTabs">
+      <button data-cat="전체" onclick="changeNoticeCat('전체')">전체</button><button data-cat="공지" onclick="changeNoticeCat('공지')">공지</button><button data-cat="행사소식" onclick="changeNoticeCat('행사소식')">행사소식</button><button data-cat="운영안내" onclick="changeNoticeCat('운영안내')">운영안내</button>
+    </div>
+    <div class="search"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="noticeSearch" type="search" placeholder="공지 검색"></div>
+  </div>
+  <div id="noticeList"></div>
+
+  <div class="sec-head" style="margin-top:56px"><h2 class="sec-title"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>자주 묻는 질문</h2></div>
+  <div id="faqList"></div>
+  <div class="alert orange" style="margin-top:24px"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div>더 궁금한 점은 행사 당일 <b>안내 부스</b>(행사장 입구)에서 물어보세요.</div></div>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="f-logo">청소년 가을 버스킹</div>
+      <p>주최·운영: 청소년 가을 버스킹 운영팀 &nbsp;|&nbsp; 행사장: 순천 조례호수공원 야외광장</p>
+      <p>본 사이트는 2026 효산고등학교 웹 포트폴리오 경진대회 1조 출품작이며, 행사 정보는 기획안을 바탕으로 구성한 예시입니다.</p>
+    </div>
+    <div class="sns">
+      <a href="#" aria-label="인스타그램 (준비 중)" onclick="toast('공식 SNS는 행사 1개월 전에 열려요!');return false;"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+      <a href="#" aria-label="유튜브 (준비 중)" onclick="toast('공연 영상은 행사 후 업로드될 예정이에요!');return false;"><svg class="ic" viewBox="0 0 24 24"><rect x="2" y="5.5" width="20" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/></svg></a>
+    </div>
+  </div>
+</footer>
+<button class="to-top" aria-label="맨 위로"><svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="toast" id="toast"></div>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/notice.js"></script>
+</body>
+</html>
