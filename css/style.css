@@ -85,7 +85,7 @@ img, svg {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, .94);
+  background: #fff;
   border-bottom: 1px solid transparent;
   transition: box-shadow .25s, border-color .25s;
 }
@@ -2073,7 +2073,7 @@ img, svg {
   position: sticky;
   top: 68px;
   z-index: 50;
-  background: rgba(255, 248, 239, .95);
+  background: #FFF8EF;
   border-bottom: 1px solid #EADCCD;
 }
 
