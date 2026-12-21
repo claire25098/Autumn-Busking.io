@@ -2456,6 +2456,15 @@ img, svg {
   color: #CFC4BA;
 }
 
+.footer .ai-credit {
+  margin-top: 6px;
+  color: #E9E1DA;
+}
+
+.footer .ai-credit b {
+  color: #fff;
+}
+
 .sns {
   display: flex;
   gap: 8px;
