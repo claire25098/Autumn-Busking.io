@@ -69,9 +69,11 @@
   </div>
   <div class="hero-ctrl">
     <button class="prev" aria-label="이전 슬라이드" onclick="showSlide(current - 1)"><svg class="ic"><use href="#i-prev"/></svg></button>
-    <div class="dots"><button class="on" aria-label="1번째 슬라이드" onclick="showSlide(0)"></button>
-    <button aria-label="2번째 슬라이드" onclick="showSlide(1)"></button>
-    <button aria-label="3번째 슬라이드" onclick="showSlide(2)"></button></div>
+    <div class="dots">
+      <button class="on" aria-label="1번째 슬라이드" onclick="showSlide(0)"></button>
+      <button aria-label="2번째 슬라이드" onclick="showSlide(1)"></button>
+      <button aria-label="3번째 슬라이드" onclick="showSlide(2)"></button>
+    </div>
     <button class="next" aria-label="다음 슬라이드" onclick="showSlide(current + 1)"><svg class="ic"><use href="#i-next"/></svg></button>
     <button class="pp" aria-label="자동 재생 정지" onclick="togglePlay()"><svg class="ic"><use href="#i-pause"/></svg></button>
   </div>
@@ -123,14 +125,16 @@
             <div class="poster-item"><img class="art" src="images/art/p5.svg" alt="순천 라임 공연 포스터"><div class="poster-cap"><small>15:30 · 힙합</small><b>순천 라임</b></div></div>
             <div class="poster-item"><img class="art" src="images/art/p7.svg" alt="노을역 공연 포스터"><div class="poster-cap"><small>16:30 · 밴드</small><b>노을역</b></div></div>
           </div></div>
-          <div class="poster-nav"><button class="prev" aria-label="이전 포스터" onclick="showPoster(posterNum - 1)"><svg class="ic"><use href="#i-prev"/></svg></button>
-    <div class="dots">
-      <button class="on" aria-label="1번째 포스터" onclick="showPoster(0)"></button>
-      <button aria-label="2번째 포스터" onclick="showPoster(1)"></button>
-      <button aria-label="3번째 포스터" onclick="showPoster(2)"></button>
-      <button aria-label="4번째 포스터" onclick="showPoster(3)"></button>
-    </div>
-    <button class="next" aria-label="다음 포스터" onclick="showPoster(posterNum + 1)"><svg class="ic"><use href="#i-next"/></svg></button></div>
+          <div class="poster-nav">
+            <button class="prev" aria-label="이전 포스터" onclick="showPoster(posterNum - 1)"><svg class="ic"><use href="#i-prev"/></svg></button>
+            <div class="dots">
+              <button class="on" aria-label="1번째 포스터" onclick="showPoster(0)"></button>
+              <button aria-label="2번째 포스터" onclick="showPoster(1)"></button>
+              <button aria-label="3번째 포스터" onclick="showPoster(2)"></button>
+              <button aria-label="4번째 포스터" onclick="showPoster(3)"></button>
+            </div>
+            <button class="next" aria-label="다음 포스터" onclick="showPoster(posterNum + 1)"><svg class="ic"><use href="#i-next"/></svg></button>
+          </div>
         </div>
         <p class="f-hint" style="margin-top:8px">※ 공연팀 이름을 누르면 팀 소개를 볼 수 있어요.</p>
       </div>
